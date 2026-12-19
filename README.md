@@ -6,13 +6,18 @@
 
 ---
 
-## Research & Projects 🔬
+## Experience 👓
 
-⚡ **High-Speed Loop-Unrolled SAR ADC Research** (`2025 ~ Present`)
-> M.S. Researcher · [Advanced Integrated Systems Design Laboratory (AIDL)](https://aidl.ssu.ac.kr/), Soongsil University
-> - Researching high-speed Loop-Unrolled SAR ADCs, comparator timing/offset behavior, and silicon measurement characterization.
+🧑‍🔬 **[Advanced Integrated Systems Design Laboratory (AIDL)](https://aidl.ssu.ac.kr/)**, Soongsil University
+> - **M.S. Researcher** (`2025.03. ~ Present`) — High-speed Loop-Unrolled SAR ADC design and silicon measurement characterization
+> - **Lab Server Administrator** (`2024.09. ~ Present`) — Linux CAD/EDA server administration and design environment maintenance
+> - **Undergraduate Research Intern** (`2024.04. ~ 2025.02.`) — Analog & mixed-signal IC design and verification
 
-🧩 **Analog Layout & Verification Automation** *(In Progress)*
+---
+
+## Projects 🧩
+
+🔧 **Analog Layout & Verification Automation** *(In Progress)*
 > Cadence Virtuoso & Physical Verification Workflow
 > - Developing Python/SKILL automation tools for layout sizing updates and fast in-editor DRC/LVS prechecks.
 
@@ -35,16 +40,22 @@
 - **IEEE TCAD** `2026` · *Co-author* — Cryogenic Bulk CMOS PDK Calibration Near 1 K
 - **IEIE Summer Conf.** `2026` · *1st Author* — Loop-Unrolled SAR ADC CDAC Driver Sizing Analysis
 - **IEIE Summer Conf.** `2026` · *Co-author* — 1.56-MS/s 12-Bit PSA-Resistant SAR ADC
+- **IEEE Access** `Under Review (Nov. 2026)` — 6-Bit 0.5–1.0-V 100–700-MS/s Loop-Unrolled SAR ADC
+- **JICAS** `Under Review (Aug. 2026)` — 8-Bit 750-MS/s Loop-Unrolled SAR ADC With Offset Calibration
+- **IEEE TCAS-II** `In Prep.` — 12-Bit SAR ADC With Low-Overhead Randomized Control for PSA Resistance
 
 ---
 
 ## Education ✍️
 
-📖 Pursuing **M.S. in Electronic Engineering**, [School of Electronic Engineering](https://ee.ssu.ac.kr/), [Soongsil University](https://ssu.ac.kr/) (`2025 ~ Present`)
+📖 Pursuing **M.S.** at [Soongsil University](https://ssu.ac.kr/) (`2025.03. ~ Present`)
+> Department: Department of Intelligent Semiconductors *(BK21 Fellowship)*<br>
 > Lab: [Advanced Integrated Systems Design Laboratory (AIDL)](https://aidl.ssu.ac.kr/) (Advisor: Prof. Young-Ha Hwang)<br>
 > Focus: Analog & Mixed-Signal IC Design, High-Speed SAR ADCs, Analog EDA Automation
 
-🎓 Graduated **B.S. in Electronic Engineering**, [School of Electronic Engineering](https://ee.ssu.ac.kr/), [Soongsil University](https://ssu.ac.kr/) (`2025`)
+🎓 Graduated **B.S.** at [Soongsil University](https://ssu.ac.kr/) (`2025.02.`)
+> Major: [School of Electronic Engineering](https://ee.ssu.ac.kr/)<br>
+> Convergence Major: Smart Car Convergence Major
 
 ---
 
@@ -82,6 +93,7 @@
 ```text
 - Native in 한국어 (Korean)
 - Working Proficiency in English
+- Little in 日本語 (Japanese)
 ```
 
 ### Available Tools & Programs 🖥️
@@ -102,4 +114,6 @@
 ## Contact 📱
 
 [![Email](https://img.shields.io/badge/Email-syham%40soongsil.ac.kr-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:syham@soongsil.ac.kr)
+[![Gmail](https://img.shields.io/badge/Gmail-syham.aidl%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:syham.aidl@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-%40haaaaamsy-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/haaaaamsy/)
 [![GitHub](https://img.shields.io/badge/GitHub-%40SeungyunHam-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SeungyunHam)
