@@ -9,9 +9,18 @@
 ## Experience 👓
 
 🧑‍🔬 **[Advanced Integrated Systems Design Laboratory (AIDL)](https://aidl.ssu.ac.kr/)**, Soongsil University
-> - **M.S. Researcher** (`2025.03. ~ Present`) — 3× CMOS tape-outs (since undergraduate research); 65-nm Loop-Unrolled SAR ADC design & silicon characterization, on-chip Verilog digital control (PRBS/One-hot, I2C slave, synthesis & PnR), and cryogenic CMOS PDK calibration/modeling
-> - **Lab Server Administrator** (`2024.09. ~ Present`) — Linux CAD/EDA server administration; built lab-wide Tcl/Python FSDB waveform extraction and Monte Carlo/PVT FFT analysis flows
-> - **Undergraduate Research Intern** (`2024.04. ~ 2025.02.`) — Analog & mixed-signal IC design and cryogenic SAR ADC research
+
+**M.S. Researcher** `2025.03. ~ Present`
+> - `3× CMOS Tape-outs` *(since undergrad)* — 65-nm LU-SAR ADC design & silicon measurement
+> - `Digital Control` — Verilog PRBS / One-hot, I2C slave, synthesis & PnR
+> - `Cryogenic PDK` — CMOS PDK calibration & sub-block verification
+
+**Lab Server Administrator** `2024.09. ~ Present`
+> - `CAD Server` — Linux EDA server & design environment administration
+> - `Lab Automation` — Tcl/Python FSDB extraction & Monte Carlo / PVT FFT flow
+
+**Undergraduate Research Intern** `2024.04. ~ 2025.02.`
+> - `Analog & Mixed-Signal IC` — Cryogenic SAR ADC circuit design
 
 ---
 
