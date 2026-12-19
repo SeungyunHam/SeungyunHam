@@ -2,7 +2,7 @@
 
 ### My Interests are.. 📌
 
-> `⚡ Analog & Mixed-Signal IC` `📈 High-Speed SAR ADC` `🧩 Analog EDA & Layout Automation` `🔍 DRC/LVS/PEX Verification` `🤖 AI-Assisted Engineering`
+> `⚡ Analog & Mixed-Signal IC` `📈 High-Speed SAR ADC` `🧩 Analog EDA & Layout Automation` `🤖 LLM & Agent-Based EDA Tools`
 
 ---
 
@@ -11,19 +11,19 @@
 🧑‍🔬 **[Advanced Integrated Systems Design Laboratory (AIDL)](https://aidl.ssu.ac.kr/)**, Soongsil University
 > - **M.S. Researcher** (`2025.03. ~ Present`) — High-speed Loop-Unrolled SAR ADC design and silicon measurement characterization
 > - **Lab Server Administrator** (`2024.09. ~ Present`) — Linux CAD/EDA server administration and design environment maintenance
-> - **Undergraduate Research Intern** (`2024.04. ~ 2025.02.`) — Analog & mixed-signal IC design and verification
+> - **Undergraduate Research Intern** (`2024.04. ~ 2025.02.`) — Analog & mixed-signal IC design
 
 ---
 
 ## Projects 🧩
 
-🔧 **Analog Layout & Verification Automation** *(In Progress)*
-> Cadence Virtuoso & Physical Verification Workflow
-> - Developing Python/SKILL automation tools for layout sizing updates and fast in-editor DRC/LVS prechecks.
+🔧 **Analog Layout Automation** *(In Progress)*
+> Cadence Virtuoso & LLM/Agent-Assisted EDA Workflow
+> - Developing Python/SKILL and LLM-assisted tools for Virtuoso layout sizing updates and fast in-editor design checks.
 
-⚙️ **Simulation, Extraction & Digital Flow Automation** *(In Progress)*
-> IC CAD & Verification Scripting
-> - Building automation workflows for circuit simulation/FFT analysis, parasitic extraction, register-map RTL generation, and measurement PCB preparation.
+⚙️ **IC Design & CAD Flow Automation** *(In Progress)*
+> Simulation, Digital RTL & PCB Scripting
+> - Building automation workflows for circuit simulation/FFT analysis, register-map RTL generation, and measurement PCB preparation.
 
 📊 **ADC Literature & Circuit Figure Utilities** *(In Progress)*
 > Mixed-Signal Research Tooling
@@ -56,6 +56,9 @@
 🎓 Graduated **B.S.** at [Soongsil University](https://ssu.ac.kr/) (`2025.02.`)
 > Major: [School of Electronic Engineering](https://ee.ssu.ac.kr/)<br>
 > Convergence Major: Smart Car Convergence Major
+
+🎓 Graduated **Gunsan Jungang High School**
+> Autonomous Private High School
 
 ---
 
@@ -101,13 +104,13 @@
 | Category | Tools |
 | :---: | :--- |
 | **Analog / Mixed-Signal EDA** | ![Cadence Virtuoso](https://img.shields.io/badge/Cadence%20Virtuoso-B31B1B?style=flat-square) ![Cadence Spectre](https://img.shields.io/badge/Cadence%20Spectre-9E1B1B?style=flat-square) ![Synopsys HSPICE](https://img.shields.io/badge/Synopsys%20HSPICE-5A2A82?style=flat-square) ![Synopsys PrimeSim](https://img.shields.io/badge/Synopsys%20PrimeSim-6D3B96?style=flat-square) |
-| **Verification & PEX** | ![Calibre DRC/LVS/PEX](https://img.shields.io/badge/Calibre%20DRC%20%2F%20LVS%20%2F%20PEX-009999?style=flat-square) ![Synopsys StarRC](https://img.shields.io/badge/Synopsys%20StarRC-5A2A82?style=flat-square) ![KLayout](https://img.shields.io/badge/KLayout-3B6998?style=flat-square) |
+| **Layout & Signoff** | ![Calibre](https://img.shields.io/badge/Calibre-009999?style=flat-square) ![Synopsys StarRC](https://img.shields.io/badge/Synopsys%20StarRC-5A2A82?style=flat-square) ![KLayout](https://img.shields.io/badge/KLayout-3B6998?style=flat-square) |
 | **Digital EDA** | ![Design Compiler](https://img.shields.io/badge/Design%20Compiler-5A2A82?style=flat-square) ![IC Compiler](https://img.shields.io/badge/IC%20Compiler-6D3B96?style=flat-square) |
 | **PCB** | ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white) ![Cadence OrCAD](https://img.shields.io/badge/Cadence%20OrCAD-B31B1B?style=flat-square) |
 | **Operating System** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square) |
 | **DevOps & Docs** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Draw.io](https://img.shields.io/badge/Draw.io-F08705?style=flat-square&logo=diagramsdotnet&logoColor=white) |
 | **IDE & Editor** | ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
-| **AI Agent** | ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![OpenAI Codex](https://img.shields.io/badge/OpenAI%20Codex-412991?style=flat-square) ![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![OpenCode](https://img.shields.io/badge/OpenCode-222222?style=flat-square) |
+| **LLM & Coding Agents** | ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![OpenAI Codex](https://img.shields.io/badge/OpenAI%20Codex-412991?style=flat-square) ![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![OpenCode](https://img.shields.io/badge/OpenCode-222222?style=flat-square) |
 
 ---
 
