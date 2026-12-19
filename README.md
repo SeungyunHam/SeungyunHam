@@ -37,12 +37,21 @@
 
 ## Publications 📄
 
-- **IEEE TCAD** `2026` · *Co-author* — Cryogenic Bulk CMOS PDK Calibration Near 1 K
-- **IEIE Summer Conf.** `2026` · *1st Author* — Loop-Unrolled SAR ADC CDAC Driver Sizing Analysis
-- **IEIE Summer Conf.** `2026` · *Co-author* — 1.56-MS/s 12-Bit PSA-Resistant SAR ADC
-- **IEEE Access** `Under Review (Nov. 2026)` — 6-Bit 0.5–1.0-V 100–700-MS/s Loop-Unrolled SAR ADC
-- **JICAS** `Under Review (Aug. 2026)` — 8-Bit 750-MS/s Loop-Unrolled SAR ADC With Offset Calibration
-- **IEEE TCAS-II** `In Prep.` — 12-Bit SAR ADC With Low-Overhead Randomized Control for PSA Resistance
+#### Published
+- ![IEEE TCAD](https://img.shields.io/badge/IEEE%20TCAD-Nov.%202026-00629B?style=flat-square) `Co-author`<br>
+  *Cryogenic Bulk CMOS PDK Calibration Near 1 K*
+- ![IEIE](https://img.shields.io/badge/IEIE%20Summer%20Conf.-Jun.%202026-2E7D6B?style=flat-square) `1st Author`<br>
+  *Loop-Unrolled SAR ADC CDAC Driver Sizing Analysis*
+- ![IEIE](https://img.shields.io/badge/IEIE%20Summer%20Conf.-Jun.%202026-2E7D6B?style=flat-square) `Co-author`<br>
+  *1.56-MS/s 12-Bit PSA-Resistant SAR ADC*
+
+#### Under Review & In Preparation
+- ![IEEE Access](https://img.shields.io/badge/IEEE%20Access-Under%20Review-D97706?style=flat-square) `Nov. 2026`<br>
+  *6-Bit 0.5–1.0-V 100–700-MS/s Loop-Unrolled SAR ADC*
+- ![JICAS](https://img.shields.io/badge/JICAS-Under%20Review-D97706?style=flat-square) `Aug. 2026`<br>
+  *8-Bit 750-MS/s Loop-Unrolled SAR ADC With Offset Calibration*
+- ![IEEE TCAS-II](https://img.shields.io/badge/IEEE%20TCAS--II-In%20Prep.-64748B?style=flat-square) `Exp. Feb. 2027`<br>
+  *12-Bit SAR ADC With Low-Overhead Randomized Control for PSA Resistance*
 
 ---
 
