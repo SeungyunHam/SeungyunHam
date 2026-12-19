@@ -9,9 +9,9 @@
 ## Experience 👓
 
 🧑‍🔬 **[Advanced Integrated Systems Design Laboratory (AIDL)](https://aidl.ssu.ac.kr/)**, Soongsil University
-> - **M.S. Researcher** (`2025.03. ~ Present`) — High-speed Loop-Unrolled SAR ADC design and silicon measurement characterization
-> - **Lab Server Administrator** (`2024.09. ~ Present`) — Linux CAD/EDA server administration and design environment maintenance
-> - **Undergraduate Research Intern** (`2024.04. ~ 2025.02.`) — Analog & mixed-signal IC design
+> - **M.S. Researcher** (`2025.03. ~ Present`) — 3× CMOS tape-outs (since undergraduate research); 65-nm Loop-Unrolled SAR ADC design & silicon characterization, on-chip Verilog digital control (PRBS/One-hot, I2C slave, synthesis & PnR), and cryogenic CMOS PDK calibration/modeling
+> - **Lab Server Administrator** (`2024.09. ~ Present`) — Linux CAD/EDA server administration; built lab-wide Tcl/Python FSDB waveform extraction and Monte Carlo/PVT FFT analysis flows
+> - **Undergraduate Research Intern** (`2024.04. ~ 2025.02.`) — Analog & mixed-signal IC design and cryogenic SAR ADC research
 
 ---
 
@@ -64,10 +64,18 @@
 
 🎓 Graduated **B.S.** at [Soongsil University](https://ssu.ac.kr/) (`2019.03. ~ 2025.02.`)
 > Major: [School of Electronic Engineering](https://ee.ssu.ac.kr/)<br>
-> Convergence Major: Smart Car Convergence Major
+> Convergence Major: Smart Car Convergence Major<br>
+> Thesis: *Design of a 1-GS/s, 8-Bit Loop-Unrolled SAR ADC for Cryogenic Qubit Readout*
 
 🎓 Graduated **Gunsan Jungang High School** (`2016.03. ~ 2019.02.`)
 > Autonomous Private High School
+
+---
+
+## Volunteering 🤝
+
+🌱 **Education & Academic Mentoring** (`2019.05. ~ 2021.01.` · **113 hrs**)
+> Elementary education support and academic mentoring
 
 ---
 
