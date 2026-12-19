@@ -2,7 +2,7 @@
 
 ### My Interests are.. 📌
 
-> `⚡ Analog & Mixed-Signal IC` `📈 High-Speed SAR ADC` `🧩 Analog EDA & Layout Automation` `🤖 LLM & Agent-Based EDA Tools`
+> `⚡ Analog & Mixed-Signal IC` `📈 High-Speed SAR ADC` `🧩 Analog EDA & Layout Automation` `🤖 Agent Engineering for IC Design Automation`
 
 ---
 
@@ -73,13 +73,19 @@
 
 ## Abilities ❗
 
-### Programming & HDL Languages 💻
+### IC & Engineering Languages ⚡
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Cadence SKILL](https://img.shields.io/badge/Cadence%20SKILL-B31B1B?style=flat-square)
 ![Verilog / SystemVerilog](https://img.shields.io/badge/Verilog%20%2F%20SystemVerilog-1B1F23?style=flat-square)
 ![Tcl](https://img.shields.io/badge/Tcl-2B5B84?style=flat-square)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+
+### Programming & Scripting 💻
+
+> Working proficiency for EDA automation, data analysis, and embedded prototyping—understanding, steering, and integrating code effectively with LLM/coding agents.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -88,7 +94,6 @@
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
 
 ### Libraries & Frameworks 📚
 
@@ -114,8 +119,9 @@
 | :---: | :--- |
 | **Analog / Mixed-Signal EDA** | ![Cadence Virtuoso](https://img.shields.io/badge/Cadence%20Virtuoso-B31B1B?style=flat-square) ![Cadence Spectre](https://img.shields.io/badge/Cadence%20Spectre-9E1B1B?style=flat-square) ![Synopsys HSPICE](https://img.shields.io/badge/Synopsys%20HSPICE-5A2A82?style=flat-square) ![Synopsys PrimeSim](https://img.shields.io/badge/Synopsys%20PrimeSim-6D3B96?style=flat-square) |
 | **Layout & Signoff** | ![Calibre](https://img.shields.io/badge/Calibre-009999?style=flat-square) ![Synopsys StarRC](https://img.shields.io/badge/Synopsys%20StarRC-5A2A82?style=flat-square) ![KLayout](https://img.shields.io/badge/KLayout-3B6998?style=flat-square) |
-| **Digital EDA** | ![Design Compiler](https://img.shields.io/badge/Design%20Compiler-5A2A82?style=flat-square) ![IC Compiler](https://img.shields.io/badge/IC%20Compiler-6D3B96?style=flat-square) |
+| **Digital EDA** | ![Cadence Xcelium](https://img.shields.io/badge/Cadence%20Xcelium-B31B1B?style=flat-square) ![Design Compiler](https://img.shields.io/badge/Design%20Compiler-5A2A82?style=flat-square) ![IC Compiler](https://img.shields.io/badge/IC%20Compiler-6D3B96?style=flat-square) |
 | **PCB** | ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white) ![Cadence OrCAD](https://img.shields.io/badge/Cadence%20OrCAD-B31B1B?style=flat-square) |
+| **Embedded / MCU** | ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white) |
 | **Operating System** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square) |
 | **DevOps & Docs** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Draw.io](https://img.shields.io/badge/Draw.io-F08705?style=flat-square&logo=diagramsdotnet&logoColor=white) |
 | **IDE & Editor** | ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
