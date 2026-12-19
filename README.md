@@ -11,7 +11,7 @@
 🧑‍🔬 **[Advanced Integrated Systems Design Laboratory (AIDL)](https://aidl.ssu.ac.kr/)**, Soongsil University
 
 **M.S. Researcher** `2025.03. ~ Present`
-> - `3× CMOS Tape-outs` *(since undergrad)* — 65-nm LU-SAR ADC design & silicon measurement
+> - `3× CMOS Tape-outs` *(since undergrad)* — 28-nm & 65-nm CMOS IC design & silicon measurement
 > - `Digital Control` — Verilog PRBS / One-hot, I2C slave, synthesis & PnR
 > - `Cryogenic PDK` — CMOS PDK calibration & sub-block verification
 
