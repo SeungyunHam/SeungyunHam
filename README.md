@@ -38,7 +38,7 @@
 ## Publications 📄
 
 #### Published
-- ![IEEE TCAD](https://img.shields.io/badge/IEEE%20TCAD-Nov.%202026-00629B?style=flat-square) `Co-author`<br>
+- [![IEEE TCAD](https://img.shields.io/badge/IEEE%20TCAD-Nov.%202026-00629B?style=flat-square)](https://doi.org/10.1109/TCAD.2026.3695394) `Co-author`<br>
   *Cryogenic Bulk CMOS PDK Calibration Near 1 K*
 - ![IEIE](https://img.shields.io/badge/IEIE%20Summer%20Conf.-Jun.%202026-2E7D6B?style=flat-square) `1st Author`<br>
   *Loop-Unrolled SAR ADC CDAC Driver Sizing Analysis*
@@ -46,9 +46,9 @@
   *1.56-MS/s 12-Bit PSA-Resistant SAR ADC*
 
 #### Under Review & In Preparation
-- ![IEEE Access](https://img.shields.io/badge/IEEE%20Access-Under%20Review-D97706?style=flat-square) `Nov. 2026`<br>
+- ![IEEE Access](https://img.shields.io/badge/IEEE%20Access-Under%20Review-D97706?style=flat-square) `1st Author` `Nov. 2026`<br>
   *6-Bit 0.5–1.0-V 100–700-MS/s Loop-Unrolled SAR ADC*
-- ![JICAS](https://img.shields.io/badge/JICAS-Under%20Review-D97706?style=flat-square) `Aug. 2026`<br>
+- ![JICAS](https://img.shields.io/badge/JICAS-Under%20Review-D97706?style=flat-square) `Co-first Author` `Aug. 2026`<br>
   *8-Bit 750-MS/s Loop-Unrolled SAR ADC With Offset Calibration*
 - ![IEEE TCAS-II](https://img.shields.io/badge/IEEE%20TCAS--II-In%20Prep.-64748B?style=flat-square) `Exp. Feb. 2027`<br>
   *12-Bit SAR ADC With Low-Overhead Randomized Control for PSA Resistance*
@@ -57,16 +57,16 @@
 
 ## Education ✍️
 
-📖 Pursuing **M.S.** at [Soongsil University](https://ssu.ac.kr/) (`2025.03. ~ Present`)
+📖 Pursuing **M.S.** at [Soongsil University](https://ssu.ac.kr/) (`2025.03. ~ 2027.02., Expected`)
 > Department: Department of Intelligent Semiconductors *(BK21 Fellowship)*<br>
 > Lab: [Advanced Integrated Systems Design Laboratory (AIDL)](https://aidl.ssu.ac.kr/) (Advisor: Prof. Young-Ha Hwang)<br>
-> Focus: Analog & Mixed-Signal IC Design, High-Speed SAR ADCs, Analog EDA Automation
+> Thesis: *Design of a High-Speed, Voltage-Scalable Loop-Unrolled SAR ADC*
 
-🎓 Graduated **B.S.** at [Soongsil University](https://ssu.ac.kr/) (`2025.02.`)
+🎓 Graduated **B.S.** at [Soongsil University](https://ssu.ac.kr/) (`2019.03. ~ 2025.02.`)
 > Major: [School of Electronic Engineering](https://ee.ssu.ac.kr/)<br>
 > Convergence Major: Smart Car Convergence Major
 
-🎓 Graduated **Gunsan Jungang High School**
+🎓 Graduated **Gunsan Jungang High School** (`2016.03. ~ 2019.02.`)
 > Autonomous Private High School
 
 ---
