@@ -54,13 +54,6 @@
 - ![IEIE](https://img.shields.io/badge/IEIE%20Summer%20Conf.-Jun.%202026-2E7D6B?style=flat-square) `Co-author`<br>
   *1.56-MS/s 12-Bit PSA-Resistant SAR ADC*
 
-#### Under Review & In Preparation
-- ![IEEE Access](https://img.shields.io/badge/IEEE%20Access-Under%20Review-D97706?style=flat-square) `1st Author` `Nov. 2026`<br>
-  *6-Bit 0.5–1.0-V 100–700-MS/s Loop-Unrolled SAR ADC*
-- ![JICAS](https://img.shields.io/badge/JICAS-Under%20Review-D97706?style=flat-square) `Co-first Author` `Aug. 2026`<br>
-  *8-Bit 750-MS/s Loop-Unrolled SAR ADC With Offset Calibration*
-- ![IEEE TCAS-II](https://img.shields.io/badge/IEEE%20TCAS--II-In%20Prep.-64748B?style=flat-square) `Exp. Feb. 2027`<br>
-  *12-Bit SAR ADC With Low-Overhead Randomized Control for PSA Resistance*
 
 ---
 
